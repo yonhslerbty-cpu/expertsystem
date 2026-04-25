@@ -1,0 +1,31 @@
+package projects.araprog.autosearchsystem;
+
+public record CarRecord(
+    double horsePower,
+    double torque,
+    double length,
+    double width,
+    double height,
+    double weight,
+    double clearance,
+    double wheelBase,
+    double frontTrackWidth,
+    double rearTrackWidth,
+    String wheelSize,
+    String rimSize,
+    double trunkCapacity,
+    double fuelTankCapacity,
+    double engineCapacity,
+    CarBodyType bodyType,
+    CarBrandType brandType,
+    CarWheelDriveType WDType,
+    CarTransmissionType transmissionType,
+    CarSteeringWheelSide SWSlide,
+    CarFuelType fuelType,
+    int year,
+    Long odometer,
+    String color,
+    String engine,
+    String VIN,
+    String PlateNumber
+){}

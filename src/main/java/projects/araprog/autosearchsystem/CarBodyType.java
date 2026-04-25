@@ -1,0 +1,31 @@
+package projects.araprog.autosearchsystem;
+
+public enum CarBodyType {
+    SUV,
+    Cabrio,
+    Targa,
+    Coupe,
+    Sedan,
+    Van,
+    Bus,
+    Musclecar,
+    Sportcar,
+    Supercar,
+    Keycar,
+    Motorcycle,
+    Minitruck,
+    Truck,
+    Pickup,
+    Compact,
+    Hatchback,
+    Wagon,
+    Limousine,
+    Roadster,
+    Micro,
+    Minivan,
+    Liftback,
+    Camper,
+    Monstertruck,
+    EUTruck,
+    USTruck
+}
